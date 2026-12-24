@@ -11,9 +11,11 @@ class ContractTest(unittest.TestCase):
     def test_duplicate(self):
         with self.assertRaises(ValueError):validate(pd.concat([self.d,self.d.iloc[:1]]))
     def test_nan(self):
+        self.d['terminees'] = self.d['terminees'].astype(float)
         self.d.loc[0,'terminees']=float('nan')
         with self.assertRaises(ValueError):validate(self.d)
     def test_inf(self):
+        self.d['heures_hors_vacation'] = self.d['heures_hors_vacation'].astype(float)
         self.d.loc[0,'heures_hors_vacation']=float('inf')
         with self.assertRaises(ValueError):validate(self.d)
     def test_invalid_rate(self):
