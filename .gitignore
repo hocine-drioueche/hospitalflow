@@ -20,3 +20,5 @@ docs/audit_initial.md
 !.env.example
 *.pem
 *.key
+
+*Zone.Identifier
