@@ -1,0 +1,26 @@
+test_conservation (test_contract.ContractTest.test_conservation) ... ok
+test_duplicate (test_contract.ContractTest.test_duplicate) ... ok
+test_horizon (test_contract.ContractTest.test_horizon) ... ok
+test_inf (test_contract.ContractTest.test_inf) ... /tmp/hf-release/HospitalFlow/tests/test_contract.py:17: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value 'inf' has dtype incompatible with int64, please explicitly cast to a compatible dtype first.
+  self.d.loc[0,'heures_hors_vacation']=float('inf')
+ok
+test_invalid_rate (test_contract.ContractTest.test_invalid_rate) ... ok
+test_missing_seed (test_contract.ContractTest.test_missing_seed) ... ok
+test_n_wrong (test_contract.ContractTest.test_n_wrong) ... ok
+test_nan (test_contract.ContractTest.test_nan) ... ok
+test_no_silent_pair_drop (test_contract.ContractTest.test_no_silent_pair_drop) ... ok
+test_valid (test_contract.ContractTest.test_valid) ... ok
+test_all_pages (test_dashboard.DashboardTest.test_all_pages) ... 2026-12-24 15:03:40.174 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_annual_reference (test_dashboard.DashboardTest.test_annual_reference) ... 2026-12-24 15:03:42.502 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_campaigns (test_dashboard.DashboardTest.test_campaigns) ... ok
+test_filters (test_dashboard.DashboardTest.test_filters) ... 2026-12-24 15:03:43.406 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_final_campaigns (test_dashboard.DashboardTest.test_final_campaigns) ... ok
+test_paired_statistics (test_dashboard.DashboardTest.test_paired_statistics) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 5.262s
+
+OK

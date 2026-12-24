@@ -1,0 +1,9 @@
+.venv
+.git
+__pycache__
+**/__pycache__
+results/runs
+engine/results
+data_pipeline/data/hospitalflow.sqlite
+data_pipeline/data/interventions_v1.csv
+data_pipeline/data/interventions_v2.csv

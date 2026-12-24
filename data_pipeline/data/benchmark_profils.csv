@@ -1,0 +1,51 @@
+specialite,mode_patient,benchmark_loc,benchmark_specialite,phase,nb_classes,effectif_reference,moyenne_min,ecart_type_min,source,correspondance
+orthopedie,inpatient,University Clinics,Trauma,AN induction,78,5634,18.67589484199952,12.53131978574772,10.5281/zenodo.7147921,proxy
+orthopedie,inpatient,University Clinics,Trauma,Surgical Lead-in,78,5634,33.834332529939545,13.131738054141945,10.5281/zenodo.7147921,proxy
+orthopedie,inpatient,University Clinics,Trauma,Incision-to-closure,78,5634,86.42150506377313,59.13512762785435,10.5281/zenodo.7147921,proxy
+orthopedie,inpatient,University Clinics,Trauma,Surgical Lead-out,78,5634,7.901360320997136,5.288934219509731,10.5281/zenodo.7147921,proxy
+orthopedie,inpatient,University Clinics,Trauma,AN emergence,78,5634,9.794355239329633,11.842876708514403,10.5281/zenodo.7147921,proxy
+orthopedie,outpatient,University Clinics,Trauma,AN induction,4,139,9.661458545350488,6.46295048623619,10.5281/zenodo.7147921,proxy
+orthopedie,outpatient,University Clinics,Trauma,Surgical Lead-in,4,139,18.05418081121011,9.699609133260099,10.5281/zenodo.7147921,proxy
+orthopedie,outpatient,University Clinics,Trauma,Incision-to-closure,4,139,23.41171948590942,14.040867809908615,10.5281/zenodo.7147921,proxy
+orthopedie,outpatient,University Clinics,Trauma,Surgical Lead-out,4,139,4.140724736813928,2.398057191060004,10.5281/zenodo.7147921,proxy
+orthopedie,outpatient,University Clinics,Trauma,AN emergence,4,139,7.605395197436535,8.916948793202828,10.5281/zenodo.7147921,proxy
+viscerale,inpatient,University Clinics,General,AN induction,113,10617,22.285114130155424,16.474483666971047,10.5281/zenodo.7147921,proxy
+viscerale,inpatient,University Clinics,General,Surgical Lead-in,113,10617,30.535683826104005,13.960248091259349,10.5281/zenodo.7147921,proxy
+viscerale,inpatient,University Clinics,General,Incision-to-closure,113,10617,125.46946613447375,108.39265776570609,10.5281/zenodo.7147921,proxy
+viscerale,inpatient,University Clinics,General,Surgical Lead-out,113,10617,6.775437441911005,6.570499444512269,10.5281/zenodo.7147921,proxy
+viscerale,inpatient,University Clinics,General,AN emergence,113,10617,12.024449403034573,13.812468351558357,10.5281/zenodo.7147921,proxy
+viscerale,outpatient,Maximum excl. University Clinics,General,AN induction,9,858,9.596944192266715,6.7410290085311475,10.5281/zenodo.7147921,proxy
+viscerale,outpatient,Maximum excl. University Clinics,General,Surgical Lead-in,9,858,15.341073131915294,11.191117692284676,10.5281/zenodo.7147921,proxy
+viscerale,outpatient,Maximum excl. University Clinics,General,Incision-to-closure,9,858,31.610872460491784,20.168253832330567,10.5281/zenodo.7147921,proxy
+viscerale,outpatient,Maximum excl. University Clinics,General,Surgical Lead-out,9,858,3.5911472849876467,2.5692099461894253,10.5281/zenodo.7147921,proxy
+viscerale,outpatient,Maximum excl. University Clinics,General,AN emergence,9,858,8.568303339736344,7.407425420877142,10.5281/zenodo.7147921,proxy
+orl,inpatient,University Clinics,Otolaryngology,AN induction,118,15044,11.887739134382397,6.642714417269911,10.5281/zenodo.7147921,directe
+orl,inpatient,University Clinics,Otolaryngology,Surgical Lead-in,118,15044,16.59555897404739,12.89381941517473,10.5281/zenodo.7147921,directe
+orl,inpatient,University Clinics,Otolaryngology,Incision-to-closure,118,15044,59.782695978373354,53.35770517957937,10.5281/zenodo.7147921,directe
+orl,inpatient,University Clinics,Otolaryngology,Surgical Lead-out,118,15044,4.244524091862117,4.803694534303986,10.5281/zenodo.7147921,directe
+orl,inpatient,University Clinics,Otolaryngology,AN emergence,118,15044,11.81359621563029,10.887234924732532,10.5281/zenodo.7147921,directe
+orl,outpatient,University Clinics,Otolaryngology,AN induction,4,609,9.812445662931133,4.925332839644056,10.5281/zenodo.7147921,directe
+orl,outpatient,University Clinics,Otolaryngology,Surgical Lead-in,4,609,6.5861018829870925,5.7484128617906025,10.5281/zenodo.7147921,directe
+orl,outpatient,University Clinics,Otolaryngology,Incision-to-closure,4,609,22.427024489965056,14.73823437614213,10.5281/zenodo.7147921,directe
+orl,outpatient,University Clinics,Otolaryngology,Surgical Lead-out,4,609,2.8675694459640355,2.9437556879852402,10.5281/zenodo.7147921,directe
+orl,outpatient,University Clinics,Otolaryngology,AN emergence,4,609,12.285712078123057,9.321097349016936,10.5281/zenodo.7147921,directe
+gynecologie,inpatient,University Clinics,Gyn & Obstetrics,AN induction,42,4269,10.757992618393484,8.288687210733228,10.5281/zenodo.7147921,proxy
+gynecologie,inpatient,University Clinics,Gyn & Obstetrics,Surgical Lead-in,42,4269,22.80191249538268,11.107949326033467,10.5281/zenodo.7147921,proxy
+gynecologie,inpatient,University Clinics,Gyn & Obstetrics,Incision-to-closure,42,4269,66.16034284224597,53.13767568737711,10.5281/zenodo.7147921,proxy
+gynecologie,inpatient,University Clinics,Gyn & Obstetrics,Surgical Lead-out,42,4269,5.236599755593774,4.359910829580538,10.5281/zenodo.7147921,proxy
+gynecologie,inpatient,University Clinics,Gyn & Obstetrics,AN emergence,42,4269,7.969567637367042,8.667151938305286,10.5281/zenodo.7147921,proxy
+gynecologie,outpatient,University Clinics,Gyn & Obstetrics,AN induction,9,799,6.536061861640826,3.8255955728714905,10.5281/zenodo.7147921,proxy
+gynecologie,outpatient,University Clinics,Gyn & Obstetrics,Surgical Lead-in,9,799,10.536811519877364,8.285378562329939,10.5281/zenodo.7147921,proxy
+gynecologie,outpatient,University Clinics,Gyn & Obstetrics,Incision-to-closure,9,799,14.263196113054976,10.158120969933648,10.5281/zenodo.7147921,proxy
+gynecologie,outpatient,University Clinics,Gyn & Obstetrics,Surgical Lead-out,9,799,3.1317000380550075,2.1683464961415466,10.5281/zenodo.7147921,proxy
+gynecologie,outpatient,University Clinics,Gyn & Obstetrics,AN emergence,9,799,5.997646202465258,5.207313768621571,10.5281/zenodo.7147921,proxy
+obstetrique,inpatient,University Clinics,Gyn & Obstetrics,AN induction,42,4269,10.757992618393484,8.288687210733228,10.5281/zenodo.7147921,proxy
+obstetrique,inpatient,University Clinics,Gyn & Obstetrics,Surgical Lead-in,42,4269,22.80191249538268,11.107949326033467,10.5281/zenodo.7147921,proxy
+obstetrique,inpatient,University Clinics,Gyn & Obstetrics,Incision-to-closure,42,4269,66.16034284224597,53.13767568737711,10.5281/zenodo.7147921,proxy
+obstetrique,inpatient,University Clinics,Gyn & Obstetrics,Surgical Lead-out,42,4269,5.236599755593774,4.359910829580538,10.5281/zenodo.7147921,proxy
+obstetrique,inpatient,University Clinics,Gyn & Obstetrics,AN emergence,42,4269,7.969567637367042,8.667151938305286,10.5281/zenodo.7147921,proxy
+obstetrique,outpatient,University Clinics,Gyn & Obstetrics,AN induction,9,799,6.536061861640826,3.8255955728714905,10.5281/zenodo.7147921,proxy
+obstetrique,outpatient,University Clinics,Gyn & Obstetrics,Surgical Lead-in,9,799,10.536811519877364,8.285378562329939,10.5281/zenodo.7147921,proxy
+obstetrique,outpatient,University Clinics,Gyn & Obstetrics,Incision-to-closure,9,799,14.263196113054976,10.158120969933648,10.5281/zenodo.7147921,proxy
+obstetrique,outpatient,University Clinics,Gyn & Obstetrics,Surgical Lead-out,9,799,3.1317000380550075,2.1683464961415466,10.5281/zenodo.7147921,proxy
+obstetrique,outpatient,University Clinics,Gyn & Obstetrics,AN emergence,9,799,5.997646202465258,5.207313768621571,10.5281/zenodo.7147921,proxy

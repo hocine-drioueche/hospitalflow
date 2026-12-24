@@ -1,0 +1,57 @@
+{
+  "jours": 365,
+  "n_replications": 10,
+  "seeds": [
+    20270101,
+    20270102,
+    20270103,
+    20270104,
+    20270105,
+    20270106,
+    20270107,
+    20270108,
+    20270109,
+    20270110
+  ],
+  "scenarios": [
+    "S0",
+    "S0_astreinte"
+  ],
+  "group": "urgences",
+  "solver_seconds": 0.05,
+  "statut": "termine",
+  "python": "3.12.16",
+  "versions": {
+    "pandas": "2.2.3",
+    "simpy": "4.1.2",
+    "ortools": "9.15.6755",
+    "scipy": "1.17.0",
+    "openpyxl": "3.1.5"
+  },
+  "commande": [
+    "engine/study.py",
+    "--group",
+    "urgences",
+    "--days",
+    "365",
+    "--replications",
+    "10",
+    "--out",
+    "results/release/urgences"
+  ],
+  "empreintes_donnees": {
+    "interventions.csv": "fade59b04cf05aeaefe3111b2cdafb8c4be5442f277724d33a5ae650a83a6374",
+    "salles.csv": "b5a564c2b753faae776037c08d1ae7f58f95ab38e14f57488234bb7b4d173922",
+    "vacations.csv": "dd0be1229011f91088e4ab7f9f29c487f9eb1c03e085e4498833cd6a513a8947",
+    "capacites_sspi.csv": "49eef80fb22a266f46a3325925df93f34d6cde96c39424ce972c169c14e4dd6a",
+    "parametres_specialites.csv": "4a441d42f70fcab390e7a05c2fcc9aaee8c0a9829727f82207bdfc141a0163bc",
+    "Surgical process data collection_Germany_2019.xlsx": "905970386571c7a2ad517719a4c5a4fa9e3375697a0523a05734ce81af45c2c1"
+  },
+  "empreintes_code": {
+    "engine/study.py": "b9a4391876c68a3f524d62c23ebec968f831a546df56c07a8645b6a182b72693",
+    "engine/simulate.py": "656e130967bdea2d2c14fead3a5a6c4c4488025822994a020020c82f6a3e7370",
+    "engine/compare.py": "6b5769cd12f936b1cb0287c18e14506e6a3b19f5e79398061275cf4514868af1",
+    "engine/optimize.py": "3d185b0a3b46512cfb824100dcc21685523a83cb2475504e992d1902e9639418",
+    "engine/robust.py": "198c7ad6b00708a0940b9b29bed55b4e050ea83b71617848d8dc396d4d3c58b8"
+  }
+}

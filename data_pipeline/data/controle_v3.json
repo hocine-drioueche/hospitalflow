@@ -1,0 +1,19 @@
+{
+  "seed": 20251226,
+  "interventions": 31291,
+  "repartition_sources": {
+    "benchmark_proxy": 15959,
+    "benchmark_agrege_proxy": 9700,
+    "hypothese_v1": 3129,
+    "benchmark_direct": 2503
+  },
+  "couvertes_par_reference_externe": 28162,
+  "non_couvertes": 3129,
+  "specialites_non_couvertes": [
+    "autres",
+    "maxillofaciale",
+    "pediatrie"
+  ],
+  "cas_sensibilite_opht_ambulatoire": 2146,
+  "validation": "OK; synthétique, moments des lois contrôlés, pas validation clinique/opérationnelle"
+}

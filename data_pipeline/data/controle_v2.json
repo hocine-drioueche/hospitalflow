@@ -1,0 +1,28 @@
+{
+  "seed_calibration": 20251225,
+  "benchmark_md5": "b7ab367f3a40472bde0bd0103581c5d2",
+  "groupes_ops": 1685,
+  "observations_source": 207635,
+  "distributions_principales": 8425,
+  "distributions_nettoyage": 17,
+  "distributions_fermeture_incision": 16,
+  "max_erreur_relative_moyennes": 7.080628944356711e-16,
+  "max_erreur_relative_variances": 3.9410615634825037e-14,
+  "interventions": 31291,
+  "calibrees_ops": 18462,
+  "calibrees_direct": 2503,
+  "calibrees_proxy": 15959,
+  "non_calibrees_ops": 12829,
+  "nettoyage_proxy": 18462,
+  "sspi_proxy": 15601,
+  "quartiles_sspi_proxy": {
+    "0.25": 93.0,
+    "0.5": 132.0,
+    "0.75": 186.0
+  },
+  "loc_benchmark": {
+    "University Clinics": 17739,
+    "Maximum excl. University Clinics": 723
+  },
+  "validation": "OK, controles structurels et reproduction des moments; pas de validation des flux ni representation exacte HUG"
+}

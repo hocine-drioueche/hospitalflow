@@ -1,0 +1,22 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.streamlit/secrets.toml
+data_pipeline/data/hospitalflow.sqlite
+data_pipeline/data/interventions_v1.csv
+data_pipeline/data/interventions_v2.csv
+results/runs/
+engine/results/
+*.log
+.DS_Store
+
+# Private preparation material; never publish hospital exports or credentials.
+docs/script_video.md
+docs/audit_initial.md
+.env.*
+!.env.example
+*.pem
+*.key

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Citer ce démonstrateur indépendant si utilisé ; ne pas présenter ses résultats comme ceux des HUG."
+title: HospitalFlow — simulation et optimisation des flux opératoires
+version: 1.0.0
+authors:
+  - family-names: DRIOUECHE
+    given-names: Hocine
+date-released: 2026-12-24
+type: software

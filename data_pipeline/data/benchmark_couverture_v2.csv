@@ -1,0 +1,28 @@
+specialite,mode_sejour,source_durees_operatoires,benchmark_loc,effectif,moyenne_chirurgie_prevue_min,moyenne_chirurgie_tiree_min,mediane_chirurgie_tiree_min,p90_chirurgie_tiree_min
+autres,ambulatoire,hypothese_v1,,196,88.8265306122449,91.21938775510203,75.0,159.0
+autres,hospitalisation,hypothese_v1,,430,99.45581395348836,101.35581395348837,74.0,197.1
+cardiothoracique,ambulatoire,hypothese_v1,,15,251.7333333333333,284.2,204.0,577.6
+cardiothoracique,hospitalisation,hypothese_v1,,1236,221.2257281553398,227.6812297734628,199.0,426.0
+gynecologie,ambulatoire,benchmark_proxy,University Clinics,1213,14.113767518549052,14.11624072547403,12.0,27.0
+gynecologie,hospitalisation,benchmark_proxy,University Clinics,1603,66.32938240798502,66.5938864628821,54.0,129.79999999999995
+maxillofaciale,ambulatoire,hypothese_v1,,315,87.33015873015873,86.81587301587301,71.0,157.60000000000002
+maxillofaciale,hospitalisation,hypothese_v1,,624,91.86217948717947,95.26282051282053,78.5,169.0
+neurochirurgie,ambulatoire,hypothese_v1,,37,208.40540540540545,204.35135135135133,196.0,362.2
+neurochirurgie,hospitalisation,hypothese_v1,,1215,196.5547325102881,201.98024691358023,162.0,407.60000000000014
+obstetrique,hospitalisation,benchmark_proxy,University Clinics,1252,67.29632587859425,67.27635782747603,54.0,133.9000000000001
+ophtalmologie,ambulatoire,hypothese_v1,,2146,33.05219012115564,34.26607642124883,30.0,57.0
+ophtalmologie,hospitalisation,hypothese_v1,,1296,33.41512345679013,34.645833333333336,29.0,60.0
+orl,ambulatoire,benchmark_direct,University Clinics,1066,22.76829268292683,22.47936210131332,20.0,42.0
+orl,hospitalisation,benchmark_direct,University Clinics,1437,60.118997912317326,60.08072372999304,45.0,122.40000000000008
+orthopedie,ambulatoire,benchmark_proxy,University Clinics,2862,23.40566037735849,23.24772886093641,20.0,42.0
+orthopedie,hospitalisation,benchmark_proxy,University Clinics,4648,86.16351118760757,86.80464716006885,75.0,157.0
+pediatrie,ambulatoire,hypothese_v1,,566,78.78621908127208,79.7155477031802,64.5,148.5
+pediatrie,hospitalisation,hypothese_v1,,998,75.58817635270542,77.91182364729458,65.0,139.60000000000014
+plastique,ambulatoire,hypothese_v1,,390,99.03076923076924,100.06923076923076,80.5,178.0
+plastique,hospitalisation,hypothese_v1,,549,102.04735883424408,105.1511839708561,85.0,191.2
+urologie,ambulatoire,hypothese_v1,,716,80.98743016759776,82.48463687150839,67.0,148.0
+urologie,hospitalisation,hypothese_v1,,1161,80.40826873385014,84.77260981912144,70.0,148.0
+vasculaire,ambulatoire,hypothese_v1,,81,148.19753086419752,145.17283950617283,110.0,274.0
+vasculaire,hospitalisation,hypothese_v1,,858,146.87529137529137,152.33100233100234,122.0,292.60000000000014
+viscerale,ambulatoire,benchmark_proxy,Maximum excl. University Clinics,723,32.087136929460584,30.922544951590595,26.0,56.0
+viscerale,hospitalisation,benchmark_proxy,University Clinics,3658,123.13914707490432,121.56232914160744,90.0,268.0

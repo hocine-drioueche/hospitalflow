@@ -1,0 +1,17 @@
+{
+  "validation": "OK",
+  "interventions": 31291,
+  "salles": 41,
+  "vacations": 11117,
+  "campagnes": {
+    "annuel_politiques": 60,
+    "mensuel_opt_v1": 30,
+    "mensuel_robuste": 50,
+    "final_optimisation": 60,
+    "final_urgences": 20,
+    "final_sensibilites": 180,
+    "budget_005": 18,
+    "budget_025": 18
+  },
+  "lignes": 436
+}

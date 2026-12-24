@@ -1,0 +1,27 @@
+test_age_weight (test_optimize.TestOptimizer.test_age_weight) ... ok
+test_capacity_and_pacu (test_optimize.TestOptimizer.test_capacity_and_pacu) ... ok
+test_empty (test_optimize.TestOptimizer.test_empty) ... ok
+test_one_way_and_long (test_optimize.TestOptimizer.test_one_way_and_long) ... ok
+test_bypass_bound (test_policies.TestPolicies.test_bypass_bound) ... ok
+test_fifo_baseline (test_policies.TestPolicies.test_fifo_baseline) ... ok
+test_flex_one_way (test_policies.TestPolicies.test_flex_one_way) ... ok
+test_ic_single (test_policies.TestPolicies.test_ic_single) ... ok
+test_specialist_urgent_priority (test_policies.TestPolicies.test_specialist_urgent_priority) ... ok
+test_censored_urgencies (test_release.TestRelease.test_censored_urgencies) ... ok
+test_oncall_urgent_only (test_release.TestRelease.test_oncall_urgent_only) ... ok
+test_outside_plan_urgent_priority (test_release.TestRelease.test_outside_plan_urgent_priority) ... ok
+test_residual_busy_room (test_release.TestRelease.test_residual_busy_room) ... ok
+test_zero_residual_sspi (test_release.TestRelease.test_zero_residual_sspi) ... ok
+test_multicriteria_and_feasibility (test_robust.TestRobust.test_multicriteria_and_feasibility) ... ok
+test_padding_does_not_create_overtime (test_robust.TestRobust.test_padding_does_not_create_overtime) ... ok
+test_swap_respects_release_and_limit (test_robust.TestRobust.test_swap_respects_release_and_limit) ... ok
+test_dedicated_refuses_elective (test_simulate.TestModel.test_dedicated_refuses_elective) ... ok
+test_end_of_horizon_running (test_simulate.TestModel.test_end_of_horizon_running) ... ok
+test_horizon_censoring_and_overtime (test_simulate.TestModel.test_horizon_censoring_and_overtime) ... ok
+test_pacu_blocks_room (test_simulate.TestModel.test_pacu_blocks_room) ... ok
+test_priority_simultaneous (test_simulate.TestModel.test_priority_simultaneous) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.129s
+
+OK

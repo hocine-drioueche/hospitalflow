@@ -1,0 +1,33 @@
+{
+  "jours": 30,
+  "n_replications": 1,
+  "seed": 20270101,
+  "solver_seconds": 0.5,
+  "scenarios": {
+    "S3": {},
+    "OPT_V1": {},
+    "R1_equilibre": {
+      "padding": 0.1,
+      "reserve": 3,
+      "late_penalty": 2000,
+      "peak_penalty": 2500,
+      "swap_limit": 3
+    },
+    "R2_prudence": {
+      "padding": 0.15,
+      "reserve": 4,
+      "late_penalty": 5000,
+      "peak_penalty": 5000,
+      "swap_limit": 3
+    },
+    "S3_SSPI_plus2": {}
+  },
+  "statut": "termine",
+  "empreintes_donnees": {
+    "interventions.csv": "fade59b04cf05aeaefe3111b2cdafb8c4be5442f277724d33a5ae650a83a6374",
+    "salles.csv": "b5a564c2b753faae776037c08d1ae7f58f95ab38e14f57488234bb7b4d173922",
+    "vacations.csv": "dd0be1229011f91088e4ab7f9f29c487f9eb1c03e085e4498833cd6a513a8947",
+    "capacites_sspi.csv": "49eef80fb22a266f46a3325925df93f34d6cde96c39424ce972c169c14e4dd6a",
+    "parametres_specialites.csv": "4a441d42f70fcab390e7a05c2fcc9aaee8c0a9829727f82207bdfc141a0163bc"
+  }
+}

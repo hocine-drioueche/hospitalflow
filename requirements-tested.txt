@@ -1,0 +1,9 @@
+# Versions des dépendances directes constatées dans l'environnement de test (Python 3.12.16).
+# Pas un verrou complet des dépendances transitives ; installation neuve non vérifiée.
+pandas==2.2.3
+openpyxl==3.1.5
+scipy==1.17.0
+simpy==4.1.2
+ortools==9.15.6755
+streamlit==1.69.0
+plotly==6.9.0

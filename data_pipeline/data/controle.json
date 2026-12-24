@@ -1,0 +1,32 @@
+{
+  "seed": 20251224,
+  "reference_volumes": {
+    "annee": 2025,
+    "interventions": 31291,
+    "ambulatoire_cible_pct": 33
+  },
+  "synthetic_only": true,
+  "interventions": 31291,
+  "ambulatoire": 10326,
+  "urgences": 5216,
+  "salles": 41,
+  "vacations": 11117,
+  "cas_sspi": 29669,
+  "volumes_specialites": {
+    "ophtalmologie": 3442,
+    "viscerale": 4381,
+    "obstetrique": 1252,
+    "autres": 626,
+    "cardiothoracique": 1251,
+    "gynecologie": 2816,
+    "maxillofaciale": 939,
+    "neurochirurgie": 1252,
+    "orl": 2503,
+    "orthopedie": 7510,
+    "pediatrie": 1564,
+    "plastique": 939,
+    "urologie": 1877,
+    "vasculaire": 939
+  },
+  "validation": "OK; cohérence structurelle seulement, pas validation clinique ou opérationnelle"
+}
